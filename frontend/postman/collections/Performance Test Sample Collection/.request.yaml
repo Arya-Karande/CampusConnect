@@ -1,0 +1,14 @@
+$kind: http-request
+name: ""
+url: http://localhost:5000/api/auth/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"email\": \"YOUR_REGISTERED_EMAIL\",\r
+
+    \  \"password\": \"YOUR_REGISTERED_PASSWORD\"\r
+
+    }"
+order: 1000
